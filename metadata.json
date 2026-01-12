@@ -1,0 +1,5 @@
+{
+  "name": "FinanceView Pro Dashboard",
+  "description": "A high-performance stock monitoring dashboard that provides real-time insights, interactive price charts, and multi-stock grid views using Gemini's search grounding for up-to-date market data.",
+  "requestFramePermissions": []
+}
